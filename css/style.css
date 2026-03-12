@@ -1,0 +1,704 @@
+.padding-section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.shadow-bottom {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.7);
+  /* ظل لتحت */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.my-btn-border {
+  border: 5px solid white !important;
+}
+
+.btn-hover-shadow:hover {
+  border: 5px solid #d6d8eb !important;
+  background-color: #3393ff;
+}
+
+/* TODO --- semi-headings ---*/
+
+.semi-headings {
+  position: relative;
+  font-size: clamp(1rem, 2rem, 3rem);
+  width: fit-content;
+  padding-bottom: 0.5rem;
+}
+
+.semi-headings::after {
+  content: "";
+  width: 70%;
+  height: 3px;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  background-color: var(--bs-blue);
+}
+
+/* TODO Headings */
+
+.headings {
+  position: relative;
+}
+
+.headings h2 {
+  font-size: clamp(1.5rem, 2.5rem, 3rem);
+  color: #0a090f;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.headings p {
+  color: #4e4e4e;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.headings::after {
+  content: "";
+  width: 3%;
+  height: 0.3rem;
+  position: absolute;
+  bottom: -25%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--bs-blue);
+}
+
+/*TODO Navbar Styles */
+/* شيل السهم الافتراضي */
+.dropdown-toggle::after {
+  display: none !important;
+}
+
+.navbar .container .navbar-nav .nav-item a.nav-link.active {
+  position: relative;
+  width: fit-content;
+  transition: all 10s;
+  -webkit-transition: all 10s;
+  -moz-transition: all 10s;
+  -ms-transition: all 10s;
+  -o-transition: all 10s;
+}
+.navbar .container .navbar-nav .nav-item a{
+  position: relative;
+}
+.navbar .container .navbar-nav .nav-item a::after {
+  content: "";
+  width: 0;
+  height: 0.1rem;
+  background-color: #fff;
+  display: block;
+  position: absolute;
+  bottom: 10%;
+  left: 0;
+  transition: width 0.4s;
+}
+
+.navbar .container .navbar-nav .nav-item a:hover::after {
+  width: 100%;
+}
+
+.navbar .container .navbar-nav .nav-item a.nav-link.active::after {
+  content: "";
+  width: 100%;
+  height: 0.1rem;
+  background-color: #fff;
+  display: block;
+  position: absolute;
+  bottom: 10%;
+  left: 0;
+}
+
+/*TODO End Navbar Styles */
+/*TODO Header styles */
+.home {
+  /* min-height: 100vh; */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.523)),
+    url(../images/hero-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #fff;
+}
+
+.home .container {
+  min-height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.home .container .header-content {
+  text-align: center;
+}
+
+.home .container .header-content span.h1 {
+  position: relative;
+  display: block;
+}
+
+.home .container .header-content span.h1::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: typing 16s infinite;
+}
+
+/* //////////////////////////////////////// */
+@keyframes typing {
+  0% {
+    content: "|";
+  }
+
+  0.78125% {
+    content: "D|";
+  }
+
+  1.5625% {
+    content: "De|";
+  }
+
+  2.34375% {
+    content: "Des|";
+  }
+
+  3.125% {
+    content: "Desi|";
+  }
+
+  3.90625% {
+    content: "Desig|";
+  }
+
+  4.6875% {
+    content: "Design|";
+  }
+
+  5.46875% {
+    content: "Designe|";
+  }
+
+  6.25% {
+    content: "Designer|";
+  }
+
+  /* فترة ثبات الكلمة قبل الحذف */
+
+  21.875% {
+    content: "Designer|";
+  }
+
+  22.265625% {
+    content: "Designe|";
+  }
+
+  22.65625% {
+    content: "Design|";
+  }
+
+  23.046875% {
+    content: "Desig|";
+  }
+
+  23.4375% {
+    content: "Desi|";
+  }
+
+  23.828125% {
+    content: "Des|";
+  }
+
+  24.21875% {
+    content: "De|";
+  }
+
+  24.609375% {
+    content: "D|";
+  }
+
+  25% {
+    content: "|";
+  }
+
+  25.69444444444444% {
+    content: "D|";
+  }
+
+  26.38888888888889% {
+    content: "De|";
+  }
+
+  27.08333333333333% {
+    content: "Dev|";
+  }
+
+  27.77777777777778% {
+    content: "Deve|";
+  }
+
+  28.47222222222222% {
+    content: "Devel|";
+  }
+
+  29.16666666666667% {
+    content: "Develo|";
+  }
+
+  29.86111111111111% {
+    content: "Develop|";
+  }
+
+  30.55555555555556% {
+    content: "Develope|";
+  }
+
+  31.25% {
+    content: "Developer|";
+  }
+
+  /* فترة ثبات الكلمة قبل الحذف */
+
+  46.875% {
+    content: "Developer|";
+  }
+
+  47.22222222222222% {
+    content: "Develope|";
+  }
+
+  47.56944444444444% {
+    content: "Develop|";
+  }
+
+  47.91666666666667% {
+    content: "Develo|";
+  }
+
+  48.26388888888889% {
+    content: "Devel|";
+  }
+
+  48.61111111111111% {
+    content: "Deve|";
+  }
+
+  48.95833333333333% {
+    content: "Dev|";
+  }
+
+  49.30555555555556% {
+    content: "De|";
+  }
+
+  49.65277777777778% {
+    content: "D|";
+  }
+
+  50% {
+    content: "|";
+  }
+
+  50.625% {
+    content: "F|";
+  }
+
+  51.25% {
+    content: "Fr|";
+  }
+
+  51.875% {
+    content: "Fre|";
+  }
+
+  52.5% {
+    content: "Free|";
+  }
+
+  53.125% {
+    content: "Freel|";
+  }
+
+  53.75% {
+    content: "Freela|";
+  }
+
+  54.375% {
+    content: "Freelan|";
+  }
+
+  55% {
+    content: "Freelanc|";
+  }
+
+  55.625% {
+    content: "Freelance|";
+  }
+
+  56.25% {
+    content: "Freelancer|";
+  }
+
+  /* فترة ثبات الكلمة قبل الحذف */
+
+  71.875% {
+    content: "Freelancer|";
+  }
+
+  72.1875% {
+    content: "Freelance|";
+  }
+
+  72.5% {
+    content: "Freelanc|";
+  }
+
+  72.8125% {
+    content: "Freelan|";
+  }
+
+  73.125% {
+    content: "Freela|";
+  }
+
+  73.4375% {
+    content: "Freel|";
+  }
+
+  73.75% {
+    content: "Free|";
+  }
+
+  74.0625% {
+    content: "Fre|";
+  }
+
+  74.375% {
+    content: "Fr|";
+  }
+
+  74.6875% {
+    content: "F|";
+  }
+
+  75% {
+    content: "|";
+  }
+
+  75.52083333333333% {
+    content: "P|";
+  }
+
+  76.04166666666667% {
+    content: "Ph|";
+  }
+
+  76.5625% {
+    content: "Pho|";
+  }
+
+  77.08333333333333% {
+    content: "Phot|";
+  }
+
+  77.60416666666666% {
+    content: "Photo|";
+  }
+
+  78.125% {
+    content: "Photog|";
+  }
+
+  78.64583333333333% {
+    content: "Photogr|";
+  }
+
+  79.16666666666666% {
+    content: "Photogra|";
+  }
+
+  79.6875% {
+    content: "Photograp|";
+  }
+
+  80.20833333333333% {
+    content: "Photograph|";
+  }
+
+  80.72916666666666% {
+    content: "Photographe|";
+  }
+
+  81.25% {
+    content: "Photographer|";
+  }
+
+  /* فترة ثبات الكلمة قبل الحذف */
+
+  96.875% {
+    content: "Photographer|";
+  }
+
+  97.13541666666667% {
+    content: "Photographe|";
+  }
+
+  97.39583333333333% {
+    content: "Photograph|";
+  }
+
+  97.65625% {
+    content: "Photograp|";
+  }
+
+  97.91666666666667% {
+    content: "Photogra|";
+  }
+
+  98.17708333333334% {
+    content: "Photogr|";
+  }
+
+  98.43750000000001% {
+    content: "Photog|";
+  }
+
+  98.69791666666667% {
+    content: "Photo|";
+  }
+
+  98.95833333333334% {
+    content: "Phot|";
+  }
+
+  99.21875000000001% {
+    content: "Pho|";
+  }
+
+  99.47916666666667% {
+    content: "Ph|";
+  }
+
+  99.73958333333334% {
+    content: "P|";
+  }
+
+  100% {
+    content: "|";
+  }
+}
+
+/* End Header Styles */
+
+/*TODO About Styles */
+.about {
+  background-color: #f5f5f5;
+  /* padding-top: 4rem; */
+}
+
+/* End About Styles */
+
+/* Services Styles */
+.services {
+  background-color: #f5f5f5;
+}
+
+.services .container .row div .inner span.icon {
+  width: 100px;
+  height: 100px;
+  background-color: #fff;
+  border: 8px solid var(--bs-blue);
+  transition: all 0.4s;
+}
+
+.services .container .row div .inner span.icon i {
+  transition: all 0.4s;
+}
+
+.services .container .row div .inner:hover span {
+  background-color: var(--bs-blue);
+  border: 8px solid #cde1f8;
+}
+
+.services .container .row div .inner:hover span i {
+  color: #fff;
+}
+
+/* End Services Styles */
+
+/* Status Styles */
+
+.status {
+  background-image: linear-gradient(rgba(0, 120, 255, 0.6)),
+    url(../images/counters-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.status .container .row div .inner span.icon {
+  width: 60px;
+  height: 60px;
+  background-color: transparent;
+  border: 6px solid #cde1f8;
+}
+
+.status .container .row div .inner p {
+  color: #fff;
+}
+
+.status .container .row div .inner span {
+  color: #fff;
+}
+
+/* End Status Styles */
+
+/* Protfolio Styles */
+.portfolio {
+  background-color: #f5f5f5;
+}
+
+.portfolio .container .row>div div .img img {
+  transition: all 0.7s ease-in-out;
+}
+
+.portfolio .container .row>div div .img {
+  overflow: hidden;
+}
+
+.portfolio .container .row>div:hover div .img img {
+  transform: scale(1.4);
+}
+
+/* End Portfolio Styles */
+/* Carousel Styles */
+.carousel {
+  background-image: linear-gradient(rgba(0, 120, 255, 0.6)),
+    url(../images/overlay-bg.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* 
+.carousel .container {
+  width: 60%;
+  margin: auto;
+} */
+
+.carousel .container .slide .carousel-inner .carousel-item .item-info .item-content {
+  color: #fff;
+}
+
+.carousel .container .slide .carousel-indicators button {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.carousel-item {
+  transition: transform 0.8s ease-in-out;
+}
+
+/* End Carousel Styles */
+
+/* Blog Styles */
+.blog {
+  background-color: #f5f5f5;
+}
+
+.blog .container .row div .card .card-body a,
+.blog .container .row div .card .card-footer a {
+  transition: color 0.4s;
+}
+
+.blog .container .row div .card .card-body a:hover,
+.blog .container .row div .card .card-footer a:hover {
+  color: var(--bs-blue) !important;
+}
+
+.blog .container .row div .card .img {
+  position: relative;
+}
+
+.blog .container .row div .card .img::after {
+  position: absolute;
+  content: attr(data-content);
+  padding: 0.25rem 1rem;
+  font-size: 0.75rem;
+  border-radius: 5px;
+  background-color: var(--bs-blue);
+  color: white;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 50%);
+}
+
+/* End Blog Styles */
+/* Contact Styles */
+.contact {
+  background-image: linear-gradient(rgba(0, 120, 255, 0.7)),
+    url(../images/overlay-bg.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 2;
+}
+
+.contact .container {
+  margin-top: 3rem;
+}
+
+.contact .container .row div form button {
+  transition: all 0.6s;
+}
+
+.contact .container .row div ul li span {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 3px solid var(--bs-blue);
+  transition: all 0.6s;
+}
+
+.contact .container .row div ul li span:hover {
+  background-color: var(--bs-blue);
+  border: 3px solid #cde1f8;
+}
+
+.contact .container .row div ul li span a i {
+  transition: all 0.6s;
+}
+
+.contact .container .row div ul li span:hover a i {
+  color: #fff !important;
+}
+
+/* End Contact Styles */
+
+/* Footer Styles */
+footer {
+  background-color: #0062d3;
+}
+
+/* End Footer Styles */
